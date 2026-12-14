@@ -1,5 +1,17 @@
 # Changelog
 
+## Release (2026-12-14)
+
+* ember-eslint 1.2.0 (minor)
+
+#### :rocket: Enhancement
+* `ember-eslint`
+  * [#46](https://github.com/NullVoxPopuli/ember-eslint/pull/46) Parse decorators without @babel/plugin-proposal-decorators ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+  * [#44](https://github.com/NullVoxPopuli/ember-eslint/pull/44) Lint the test packages with Babel 8 ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### Committers: 1
+- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
 ## Release (2026-11-24)
 
 * ember-eslint 1.1.0 (minor)
